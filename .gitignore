@@ -1,0 +1,9 @@
+.env*
+.DS_Store
+
+hitl/
+
+# Pictures people upload; only the empty folder is kept.
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep
+
